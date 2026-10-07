@@ -1,9 +1,9 @@
 import Card from "./Card";
-import styles from "./collumn.module.css"
-function Collumn({name}){
+import styles from "./column.module.css"
+function Column({name = "Default"}){
 
     return <>
-    <div className={styles.collumn}>
+    <div className={styles.column}>
         <header>{name}</header>
         <div>
         <Card></Card>
@@ -13,4 +13,4 @@ function Collumn({name}){
     
     </>
 }
-export default Collumn;
+export default Column;

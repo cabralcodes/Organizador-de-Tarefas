@@ -1,4 +1,4 @@
-function addTask(){
+function AddTask(){
     return <>
     <div>
         <button>AdicionarTarefa</button>
@@ -6,4 +6,4 @@ function addTask(){
     </>
 }
 
-export default addTask;
+export default AddTask;

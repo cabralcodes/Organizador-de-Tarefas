@@ -1,4 +1,4 @@
-function floatingBar(){
+function FloatingBar(){
     return <>
     <div>
         <nav>

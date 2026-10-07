@@ -1,4 +1,4 @@
-function topBar(){
+function TopBar(){
     return <>
     <div>
         <h1>Organizador de Tarefas</h1>
@@ -11,4 +11,4 @@ function topBar(){
     </>
 }
 
-export default topBar;
+export default TopBar;
