@@ -41,8 +41,7 @@ nav {
 
 .Columns {
     display: flex;
-    align-items: center;
-    width: 500px;
+   width: 500px;
     height: 850px;
     margin-right: 80px;
     min-height: 300px;

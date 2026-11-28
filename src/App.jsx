@@ -1,6 +1,7 @@
 import './App.css';
 import TopBar from './components/TopBar';
-import Collumn from './components/Collumn';
+import FloatingBar from './components/FloatingBar';
+import GroupColumns from './components/GroupColumns';
 
 function App() {
  
@@ -8,9 +9,8 @@ function App() {
   return (
     <>
      <TopBar />
-     <Collumn name="To Do"/>
-     <Collumn name="Doing"/>
-     <Collumn name="Done"/>
+     <FloatingBar></FloatingBar>
+     <GroupColumns></GroupColumns>
 
     </>
   )

@@ -1,9 +1,9 @@
+import style from "./Card.module.css"
 function Card(){
     return <>
-        <div >
-            <h1>NomeTarefa</h1>
-            <p>TarafaTal</p>
-            <p>Data</p>
+        <div className={style.container} >
+            <h2>NomeTarefa</h2>
+            <p className={style.data}>Data</p>
         </div>
     </>
 }

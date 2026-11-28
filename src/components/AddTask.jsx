@@ -1,7 +1,7 @@
 function AddTask(){
     return <>
     <div>
-        <button>AdicionarTarefa</button>
+        <button>Adicionar Tarefa</button>
     </div>
     </>
 }

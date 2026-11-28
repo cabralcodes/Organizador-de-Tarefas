@@ -1,0 +1,29 @@
+.container{
+    background-color: #262A33;
+    border-radius: 14px;
+    height: 120px;
+    width: 370px;
+}
+
+
+h2 {
+margin-left: 20px;
+margin-bottom: 5px;
+font-family: var(--font-primary);
+font-weight: medium;
+font-size: 19px;
+color: #EDEDF2;
+}
+
+.data {
+    font-family: var(--font-data);
+    opacity: 40%;
+    font-size: 13px;
+    margin-left: 20px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-family: var(--font-primary);
+}
